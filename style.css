@@ -1,0 +1,130 @@
+:root{
+    --blackBackground: #111729;
+    --blackLighter: #20293A;
+    --topics: #777DB4;
+    --whiteBTN: #DBE0E8;
+    --whiteADVICE: #E3E8EE;
+    --author:#E4E8EF;
+    --icons:#4A5566;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    background: var(--blackBackground);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 2rem;
+}
+
+.struc-container{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.struc-advice{
+    padding: 4rem 6rem;
+    border-radius: 10px;
+    background-image: url(./resources/bg-image-random-quote.png);
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    background-size:contain;
+
+    max-width: 60rem;
+    box-shadow: 447px 304px 151px 0px rgba(0, 0, 0, 0), 286px 195px 138px 0px rgba(0, 0, 0, 0.01),
+  161px 110px 117px 0px rgba(0, 0, 0, 0.05), 72px 49px 87px 0px rgba(0, 0, 0, 0.09),
+  18px 12px 48px 0px rgba(0, 0, 0, 0.1);
+
+}
+
+.struc-advice__topics{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0 3rem 0;
+}
+
+.topic{
+    color: var(--topics);
+    border: 1px solid var(--topics);
+    display: inline;
+    padding: 0.2rem 1rem;
+    border-radius: 15px;
+    font-size: 1.4rem;
+}
+
+.author{
+    color: var(--author);
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 1..4rem;
+}
+
+
+
+.advice{
+    color: var(--whiteADVICE);
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.struc-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.buttons-container{
+    padding: 0.5rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn{
+    color:var(--whiteBTN);
+    text-decoration: none;
+    font-size: 1.4rem;
+
+}
+
+.struc-advice, .buttons-container{
+    background-color: var(--blackLighter);
+}
+
+
+@media (min-width:1350px){
+
+    .author{
+        font-size: 2rem;
+    }
+
+    .advice{
+        font-size: 3rem;
+    }
+
+    .btn{
+        font-size: 1.6rem;
+    }
+}
